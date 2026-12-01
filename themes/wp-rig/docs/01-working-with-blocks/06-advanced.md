@@ -10,10 +10,6 @@ In most cases these will be on the site already. If you need help displaying con
 
 
 
-|                                                              |                                                              |
+| The our team page uses several instances of the archive block to display the teams in different ways. | ![image-20261002102931923](images/image-20261002102931923.png) |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![image-20261002102931923](images/image-20261002102931923.png) | The our team page uses several instances of the archive block to display the teams in different ways. |
-|                                                              |                                                              |
-|                                                              |                                                              |
-|                                                              |                                                              |
 

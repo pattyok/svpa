@@ -21,7 +21,7 @@
     "title": "Page Headers",
     "related_file": "",
     "summary": "Editing the main menu and the site footer.",
-    "updated_at": "2026-10-16T22:14:14.905Z"
+    "updated_at": "2026-11-30T23:09:42.227Z"
   },
   {
     "slug": "header-footer",
@@ -29,7 +29,7 @@
     "title": "Site Header and Footer",
     "related_file": "",
     "summary": "Editing the main menu and the site footer.",
-    "updated_at": "2026-10-16T22:17:07.263Z"
+    "updated_at": "2026-11-30T23:10:35.492Z"
   },
   {
     "slug": "blockeditor",
@@ -37,7 +37,7 @@
     "title": "Using the Block Editor",
     "related_file": "",
     "summary": "Block editor resources and the custom blocks on this site.",
-    "updated_at": "2026-10-02T16:55:33.557Z"
+    "updated_at": "2026-11-30T23:07:29.913Z"
   },
   {
     "slug": "layout-a-page",
@@ -45,7 +45,7 @@
     "title": "Layout a Page",
     "related_file": "",
     "summary": "Get content on a page to layout consistently.",
-    "updated_at": "2026-10-16T22:19:18.493Z"
+    "updated_at": "2026-11-30T23:20:34.285Z"
   },
   {
     "slug": "images",
@@ -53,7 +53,7 @@
     "title": "Images",
     "related_file": "",
     "summary": "Blocks for displaying images",
-    "updated_at": "2026-10-16T22:41:08.419Z"
+    "updated_at": "2026-11-30T23:24:57.772Z"
   },
   {
     "slug": "image-captions",
@@ -61,7 +61,7 @@
     "title": "Image Captions & Photo Credits",
     "related_file": "",
     "summary": "Blocks for displaying images",
-    "updated_at": "2026-10-02T01:54:18.743Z"
+    "updated_at": "2026-11-30T23:27:13.900Z"
   },
   {
     "slug": "buttons",
@@ -69,7 +69,7 @@
     "title": "Buttons/Call to Action",
     "related_file": "",
     "summary": "Additional Blocks that are customized for this site.",
-    "updated_at": "2026-10-02T17:23:53.298Z"
+    "updated_at": "2026-11-30T23:29:38.509Z"
   },
   {
     "slug": "accordion",
@@ -85,31 +85,31 @@
     "title": "Advanced Blocks",
     "related_file": "",
     "summary": "Additional Blocks that are customized for this site.",
-    "updated_at": "2026-10-02T17:30:15.517Z"
+    "updated_at": "2026-11-30T23:31:29.251Z"
   },
   {
     "slug": "news",
     "category": "custom-post-types",
-    "title": "Posts (News)",
+    "title": "News (Posts)",
     "related_file": "",
     "summary": "Add/Edit News Posts",
-    "updated_at": "2026-10-02T17:49:21.338Z"
+    "updated_at": "2026-11-30T23:56:39.021Z"
   },
   {
     "slug": "people",
     "category": "custom-post-types",
-    "title": "People (Our Team)",
+    "title": "Our Team (People)",
     "related_file": "",
     "summary": "Add/Edit People",
-    "updated_at": "2026-10-02T18:01:33.293Z"
+    "updated_at": "2026-12-01T00:24:41.513Z"
   },
   {
     "slug": "jobs",
     "category": "custom-post-types",
-    "title": "Jobs (Work With Us)",
+    "title": "Work With Us (Jobs)",
     "related_file": "",
     "summary": "Add/Edit Jobs",
-    "updated_at": "2026-10-02T17:56:27.256Z"
+    "updated_at": "2026-12-01T00:27:07.527Z"
   },
   {
     "slug": "annual-reports",
@@ -117,14 +117,6 @@
     "title": "Annual Reports (Our Impact)",
     "related_file": "",
     "summary": "Add/Edit News Posts",
-    "updated_at": "2026-10-02T17:57:10.777Z"
-  },
-  {
-    "slug": "image-hot-spot",
-    "category": "custom-post-types",
-    "title": "Image Hot Spot",
-    "related_file": "",
-    "summary": "Add/Edit News Posts",
-    "updated_at": "2026-10-02T17:57:46.165Z"
+    "updated_at": "2026-12-01T01:07:07.723Z"
   }
 ]

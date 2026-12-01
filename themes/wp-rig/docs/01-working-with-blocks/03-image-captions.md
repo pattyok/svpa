@@ -19,9 +19,8 @@ You can optionally display the photo credit on a Cover Block within the Block Se
 
 Photo Captions are not typically used on a Cover Block, use an image block instead.
 
-|                                                              |                                                              |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
 | ![image-20261001184019975](images/image-20261001184019975.png) | ![image-20261001184101724](images/image-20261001184101724.png) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
 
 ## Media Text Block
 
@@ -29,8 +28,7 @@ With the Media Text Block, you can display either the caption or the credit, usi
 
 Note that the Photo Credit Functionality does not display in the editor view.
 
-|                                                              |                                                              |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
 | ![image-20261001184559565](images/image-20261001184559565.png) | ![image-20261001185113193](images/image-20261001185113193.png) Works best with a cropped image in the the view |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
 | ![image-20261001184924707](images/image-20261001184924707.png) | ![image-20261001184802290](images/image-20261001184802290.png) |
 

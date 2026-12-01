@@ -12,13 +12,14 @@ namespace WP_Rig\WP_Rig;
 
 <article id="post-<?php the_ID(); ?>" <?php post_class( 'entry page-content single-entry' ); ?>>
 
-	<?php if ( get_post_type() === 'post' ) : ?>
+
 		<div class="entry-header">
 			<div class="entry-title">
 				<?php
 				echo '<h1>' . wp_kses_post( get_the_title() ) . '</h1>';
 				?>
 			</div>
+			<?php if ( get_post_type() === 'post' ) : ?>
 			<div class="entry-meta">
 				<div class="entry-details">
 
@@ -45,17 +46,22 @@ namespace WP_Rig\WP_Rig;
 				<?php svpa()->make_social_share_links( true ); ?>
 
 			</div>
+			<?php endif; ?>
 		</div>
-		<?php if ( has_post_thumbnail() ) :
+		<?php
+		if ( has_post_thumbnail() ) :
 			$hide_image = filter_var( get_post_meta( $post->ID, '_carkeekblocks_featuredimage_hidden', true ), FILTER_VALIDATE_BOOLEAN );
 			if ( ! $hide_image ) :
+				?>
+				<div class="page-content-featured">
+					<?php get_template_part( 'template-parts/content/entry-thumbnail', get_post_type(), array( 'is_header' => false, 'include_caption' => true ) ); ?>
+				</div> <!-- .page-content-featured -->
+				<?php
+			endif;
+		endif;
 		?>
-			<div class="page-content-featured">
-				<?php get_template_part( 'template-parts/content/entry-thumbnail', get_post_type(), array( 'is_header' => false, 'include_caption' => true ) ); ?>
-			</div>
-			<?php endif; ?>
-		<?php endif; ?>
-	<?php endif; ?>
+
+
 	<?php
 	get_template_part( 'template-parts/content/entry-content', get_post_type() );
 	?>
@@ -72,4 +78,3 @@ namespace WP_Rig\WP_Rig;
 	?>
 
 <?php endif; ?>
-</div>

@@ -11,9 +11,8 @@ The site header is specifically designed to work with your site parameters. If y
 
 You can add or remove pages to the main menu. **Do not add any additional top-level items**. Sub-menus should generally stick to 5-7 items max.
 
-|                                                              |                                                              |
+| To edit the menu go to: <br /><br />  **WP-Admin** > **Appearance** > **Menus**.<br />Select the Primary menu to edit it. | ![image-20261001140400905](images/image-20261001140400905.png) |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![image-20261001140400905](images/image-20261001140400905.png) | To edit the menu go to: <br /><br />  **WP-Admin** > **Appearance** > **Menus**.<br />Select the Primary menu to edit it. |
 
 
 

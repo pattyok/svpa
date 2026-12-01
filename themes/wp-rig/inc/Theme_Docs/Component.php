@@ -129,10 +129,11 @@ class Component implements Component_Interface {
 			.theme-docs-badge.is-orphaned { background: #f8d7da; color: #842029; }
 			.theme-docs-badge.is-stale { background: #fff3cd; color: #664d03; }
 			.theme-docs-related-file { color: #646970; font-size: 13px; }
-			.theme-docs-content img { max-width: 100%; height: auto; }
+			.theme-docs-content img { max-width: 50%; height: auto; }
 			.theme-docs-content table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+			.theme-docs-content table th { font-weight: 400; }
 			.theme-docs-content table th,
-			.theme-docs-content table td { border: 1px solid #c3c4c7; padding: 8px; text-align: left; }
+			.theme-docs-content table td { border: 1px solid #c3c4c7; padding: 8px; text-align: left; vertical-align: top;}
 			.theme-docs-content table img {max-width: 300px; }
 			.theme-docs-content h2 { font-size: 1.5em; }
 			.theme-docs-content h3 { margin-top: 30px; margin-bottom: 16px; border-bottom: 1px solid #c3c4c7; }

@@ -1,9 +1,13 @@
 ---
-title: Jobs (Work With Us)
+title: Work With Us (Jobs)
 summary: Add/Edit Jobs
 ---
 
-## Template
+## Add or Edit Jobs
+
+Go to **Jobs** > **Add New**
+
+If a job is no longer active, you can set it to draft so that it is available for the next time. 
 
 
 

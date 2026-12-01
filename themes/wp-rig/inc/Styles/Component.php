@@ -75,6 +75,7 @@ class Component implements Component_Interface, Templating_Component_Interface {
 		add_action( 'enqueue_block_editor_content_assets', array( $this, 'action_add_block_scripts' ), 50 );
 
 		add_filter( 'wp_resource_hints', array( $this, 'filter_resource_hints' ), 10, 2 );
+		add_filter( 'wp_preload_resources', array( $this, 'filter_preload_resources' ) );
 	}
 
 	/**
@@ -255,7 +256,48 @@ class Component implements Component_Interface, Templating_Component_Interface {
 			);
 		}
 
+		if ( 'preconnect' === $relation_type && ! empty( $this->get_typekit_fonts_url() ) ) {
+			$urls[] = array(
+				'href' => 'https://use.typekit.net',
+				'crossorigin',
+			);
+		}
+
 		return $urls;
+	}
+
+	/**
+	 * Preloads the fonts used by headings and navigation so they arrive before first paint.
+	 *
+	 * The Museo Sans URL comes from the Typekit kit stylesheet and must match it exactly. If the kit is
+	 * republished with a new URL, update it here. A stale URL only wastes the preload; the font still loads.
+	 *
+	 * @param  array $resources Resources to preload.
+	 * @return array Resources to preload.
+	 */
+	public function filter_preload_resources( array $resources ): array {
+		$fonts = array(
+			array(
+				'href' => get_theme_file_uri( 'assets/fonts/Montserrat-Latin-VariableFont_wght.woff2' ),
+				'type' => 'font/woff2',
+			),
+		);
+
+		if ( ! empty( $this->get_typekit_fonts_url() ) ) {
+			$fonts[] = array(
+				'href' => 'https://use.typekit.net/af/69a3e8/00000000000000007735da1d/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3',
+				'type' => 'font/woff2',
+			);
+		}
+
+		foreach ( $fonts as $font ) {
+			$resources[] = $font + array(
+				'as'          => 'font',
+				'crossorigin' => 'anonymous',
+			);
+		}
+
+		return $resources;
 	}
 
 

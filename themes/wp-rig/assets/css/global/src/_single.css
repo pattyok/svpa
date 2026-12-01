@@ -124,6 +124,18 @@
 	}
 }
 
-.single-people .page-content {
-	padding-top: var(--wp--preset--spacing--50);
+
+@media screen and (min-width: 1024px) {
+	.single-people .page-content-featured {
+		float: right;
+		width: calc(var(--content-width)/2);
+		margin-right: var(--padding-responsive);
+
+		& img {
+			max-width: 100%;
+			aspect-ratio: 1 / 1;
+			object-fit: cover;
+			margin-left: 3rem;
+		}
+	}
 }

@@ -16,10 +16,9 @@ There a multiple ways to place an image on the page. The block choice will depen
 
 The Media Text block places an image and text side by side. In mobile views the image is displayed on top. This same layout could be achieved with the Columns Block and Images or an Image Block aligned right or left. The Media Text block is preferred as it will provide more consistent results.
 
-|                                                              |                                                              |
+| **From the Toolbar**<br /><br />1. Align content top or middle<br />2. Flip which side the image is on<br />3. Replace the image with a new one | ![image-20261001145922046](images/image-20261001145922046.png) |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![image-20261001145922046](images/image-20261001145922046.png) | **From the Toolbar**<br /><br />1. Align content top or middle<br />2. Flip which side the image is on<br />3. Replace the image with a new one |
-| ![image-20261001150739974](images/image-20261001150739974.png) | **From the Block Settings Pane**<br/>1. Adjust the width of the image - should be 50% unless displaying a logo<br/>2. Crop Image to Fill will set the image to a consistent size. Recommended to toggle this on unless displaying a logo or portrait layout image.<br/>3. Optionally display the Photo Credit (or Caption) - [see below](#image-captions--photo-credits)  |                                                       |
+| **From the Block Settings Pane**<br/>1. Adjust the width of the image - should be 50% unless displaying a logo<br/>2. Crop Image to Fill will set the image to a consistent size. Recommended to toggle this on unless displaying a logo or portrait layout image.<br/>3. Optionally display the Photo Credit (or Caption) - [see below](#image-captions--photo-credits) | ![image-20261001150739974](images/image-20261001150739974.png) |
 
 
 
@@ -36,9 +35,8 @@ The Cover Block allows you to add content as an overlay on top of the image. We 
 
 ![image-20261001154415540](images/image-20261001154415540.png)
 
-|                                                              |                                                              |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Cover - Overlay Quote (Pattern)**<br /><br />Places the cover block with an overlay with a quote block. | ![image-20261001154831217](images/image-20261001154831217.png) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Cover - with Overlay + Button (Pattern)**<br /><br />Places the cover block with an overlay with text and a button | ![image-20261001155103190](images/image-20261001155103190.png) |
 
 
@@ -47,9 +45,8 @@ The Cover Block allows you to add content as an overlay on top of the image. We 
 
 The extended gallery can be used in a wide variety of instances
 
-|                                                              |                                                              |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Logo Grid <br />Image Carousel (Multiple Images) <br />Image Slider (1 image at a time)<br /><br /><br />Search the Block Add menu to get a block that is pre-configured for the use case. | ![image-20261001182647015](images/image-20261001182647015.png) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
 
 | Logo Grid                               | Image Carousel                                               | Slider                                                       |
 | --------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
