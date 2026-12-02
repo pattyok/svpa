@@ -18,6 +18,9 @@
 			position: relative;
 			align-items: center;
 			letter-spacing: 0;
+			display: inline-flex;
+			justify-content: flex-start;
+			gap: 6px;
 
 			&::after {
 				background-color: currentcolor;
@@ -25,8 +28,6 @@
 				display: inline-block;
 				height: 16px;
 				width: 13px;
-				margin-left: 6px;
-
 				mask-image: url(../../images/cta_arrow.svg);
 				mask-size: auto 16px;
 				mask-repeat: no-repeat;
@@ -40,6 +41,7 @@
 				box-shadow: none !important;
 				transform: none;
 				text-decoration: none;
+				background-color: transparent !important;
 
 				&::after {
 					transform: translateX(5px);
