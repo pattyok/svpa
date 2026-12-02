@@ -65,7 +65,9 @@ export default function prodPrep( done ) {
 	// Copying misc files to the prod directory
 	return pump(
 		[
-			src( paths.export.src, { allowEmpty: true } ),
+			// encoding: false — Gulp 5 decodes files as UTF-8 by default, which corrupts
+			// binary files such as fonts and screenshot.png.
+			src( paths.export.src, { allowEmpty: true, encoding: false } ),
 			dest( gulpRelativeDest ),
 		],
 		done

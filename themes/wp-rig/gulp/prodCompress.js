@@ -30,7 +30,8 @@ export default function prodCompress( done ) {
 
 	return pump(
 		[
-			src( `${ prodThemePath }/**/*` ),
+			// encoding: false — keep binary files intact in the zip (Gulp 5 defaults to UTF-8).
+			src( `${ prodThemePath }/**/*`, { encoding: false } ),
 			zip( `${ config.theme.slug }.zip` ),
 			dest( path.normalize( `${ prodThemePath }/../` ) ),
 		],
