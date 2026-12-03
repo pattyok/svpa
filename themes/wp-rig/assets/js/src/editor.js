@@ -178,6 +178,7 @@ document.addEventListener('DOMContentLoaded', function () {
 			align: 'wide',
 			verticalAlignment: 'top',
 			imageFill: true,
+			linkDestination: 'none',
 		},
 		scope: ['inserter'],
 		keywords: ['image', 'media-text'],

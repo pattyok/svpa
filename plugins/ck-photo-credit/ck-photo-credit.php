@@ -220,7 +220,8 @@ class CK_Photo_Credit_Plugin {
 		}
 		$use_caption = ! empty( $attrs[ self::ATTR_USE_CAPTION ] );
 		if ( $use_caption ) {
-			$caption = get_post_meta( $attachment_id, '_wp_attachment_image_alt', true );
+			$caption = wp_get_attachment_caption( $attachment_id );
+
 			if ( is_string( $caption ) && '' !== trim( $caption ) ) {
 				$credit = $caption;
 			}
